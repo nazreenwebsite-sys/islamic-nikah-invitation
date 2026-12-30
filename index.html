@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Nikah Invitation</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#f5f0e5;
+ color:#174c3b;
+ font-family:Georgia,serif;
+ text-align:center;
+}
+.hero{
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ padding:30px 18px;
+ background:linear-gradient(#102f27dd,#102f27dd),
+ url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1200');
+ background-size:cover;
+ background-position:center;
+}
+.card{
+ max-width:520px;
+ width:100%;
+ padding:45px 22px;
+ border:1px solid #d9b96e;
+ outline:1px solid #d9b96e;
+ outline-offset:7px;
+ background:#f8f2e5;
+}
+.bismillah{font-size:25px;color:#b28b3c}
+.small{letter-spacing:3px;font-size:12px;margin-top:30px}
+h1{font-size:42px;margin:18px 0;color:#174c3b}
+.amp{font-size:25px;color:#b28b3c}
+.date{margin:25px 0;font-size:17px}
+button,.btn{
+ display:inline-block;
+ background:#174c3b;
+ color:white;
+ padding:13px 22px;
+ border:0;
+ text-decoration:none;
+ margin:7px;
+ cursor:pointer;
+ font-size:14px;
+}
+section{padding:65px 20px;max-width:700px;margin:auto}
+h2{color:#174c3b;font-size:30px}
+.gold{color:#b28b3c}
+footer{padding:30px;background:#174c3b;color:white}
+</style>
+</head>
+<body>
+
+<div class="hero">
+<div class="card">
+<div class="bismillah">﷽</div>
+<p class="small">WITH THE BLESSINGS OF ALLAH</p>
+<p>We joyfully invite you to celebrate</p>
+<h1>Bride Name</h1>
+<div class="amp">&</div>
+<h1>Groom Name</h1>
+<p class="date">Together with our families<br>
+request the honour of your presence<br>at our Nikah ceremony</p>
+<p class="gold">WEDDING DATE</p>
+<p>DD • MM • YYYY</p>
+<button onclick="document.getElementById('details').scrollIntoView({behavior:'smooth'})">
+OPEN INVITATION ↓
+</button>
+</div>
+</div>
+
+<section id="details">
+<h2>بَارَكَ اللَّهُ لَكُمَا</h2>
+<p>May Allah bless this beautiful union and fill your life with love, peace and happiness.</p>
+<h2 class="gold">Nikah Ceremony</h2>
+<p>Time: Add ceremony time</p>
+<p>Venue: Add wedding hall and address</p>
+<a class="btn" href="https://maps.google.com" target="_blank">VIEW LOCATION</a>
+</section>
+
+<section>
+<h2>With Love & Prayers</h2>
+<p>We look forward to celebrating this special day with you.</p>
+<a class="btn" href="https://wa.me/?text=We%20are%20happy%20to%20invite%20you%20to%20our%20Nikah!" target="_blank">RSVP ON WHATSAPP</a>
+</section>
+
+<footer>
+<p>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+<p>Made with love ❤️</p>
+</footer>
+
+</body>
+</html>
